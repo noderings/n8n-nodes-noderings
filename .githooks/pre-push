@@ -1,0 +1,4 @@
+#!/bin/sh
+# Format check and lint before every push. Enable once with `npm run hooks`.
+# The full gate, including the build and the unit tests, is `npm run check`.
+npm run --silent format:check && npm run --silent lint

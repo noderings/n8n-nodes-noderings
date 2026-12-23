@@ -1,0 +1,5 @@
+# Prettier formats the code and JSON. Prose and GitHub files keep their own layout.
+dist
+*.md
+.github
+.claude
